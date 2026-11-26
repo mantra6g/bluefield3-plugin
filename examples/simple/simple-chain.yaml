@@ -1,0 +1,14 @@
+apiVersion: core.loom.io/v1alpha1
+kind: ServiceChain
+metadata:
+  name: web-client-to-web-server
+spec:
+  from:
+    name: web-client
+    namespace: default
+  to:
+    name: web-server
+    namespace: default
+  functions:
+  - matchLabels:
+      nf: simple-nf
